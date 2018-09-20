@@ -57,6 +57,35 @@ Using extension functions cuts down on use of utility classes and makes code muc
 
 Now in code you can use <string>.replaceMultipleWhiteSpace() on any String!
 
+### Infix Functions
+
+`infix fun Header.plus(Header other) : Header {...}
+// .....
+h1, h2, h3 : Header
+h3 = h1 plus h2
+`
+
+### Operator Overloading
+
+Only predefined set of operators can be overloaded
+
+put `operator` before infix fun
+
+
+### Tail Recursive Funnction
+
+* Use tailrec keyword
+* Have correct "form"
+
+Regular recursive function:
+
+` fun fib(n: Int, a: BigInteger, b: BigInteger): BigInteger {
+    return if (n==0) b else fib(n - 1, a + b, a)
+} `
+
+If `n` is too large, it will blow up, but you can use `tailrec` to stop it from blowing up. (Basically the compiler changes to call the method as a loop instead of itself over and over)
+
+
 
 
 
