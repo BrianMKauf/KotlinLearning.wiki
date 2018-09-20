@@ -9,13 +9,9 @@
 
 ### Function Declaration:
 
-```
-fun connect(addr: URI) : Boolean {
-}
-```
+`fun connect(addr: URI) : Boolean {
+}`
 
 ### Function Expressions: 
 
-```
-fun max(a: Int, b: Int): Int = if(a>b) a else b
-```
+`fun max(a: Int, b: Int): Int = if(a>b) a else b`
