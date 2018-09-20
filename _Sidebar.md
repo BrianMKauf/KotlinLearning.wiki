@@ -1,3 +1,2 @@
-[Kotlin Fundamentals Pluralsight]
-
+**Kotlin Fundamentals Pluralsight**
 * [[Functions in Kotlin]]
