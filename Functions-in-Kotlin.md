@@ -22,7 +22,7 @@
 
 For example, if you have a `Program.kt` file with a method display, you would call `ProgramKt.display()` to call the method from the Java File.
 
-You can also use `@file:JvmName("<file-name>") and reference the Class through the <file-name>
+You can also use `@file:JvmName("<file-name>")` and reference the Class through the <file-name>
 
 
 
