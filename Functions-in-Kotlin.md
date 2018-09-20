@@ -24,5 +24,11 @@ For example, if you have a `Program.kt` file with a method display, you would ca
 
 You can also use `@file:JvmName("<file-name>")` and reference the Class through the <file-name>
 
+### Default Parameters:
+
+`fun connect(addr: URI, useProxy: Boolean = true) : Boolean {<implement-method>}`
+
+Will default useProxy to true if not given.
+
 
 
