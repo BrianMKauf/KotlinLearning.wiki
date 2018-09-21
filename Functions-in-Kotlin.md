@@ -61,11 +61,12 @@ Now in code you can use <string>.replaceMultipleWhiteSpace() on any String!
 
 ### Infix Functions
 
-`infix fun Header.plus(Header other) : Header {...}
+```
+infix fun Header.plus(Header other) : Header {...}
 // .....
 h1, h2, h3 : Header
 h3 = h1 plus h2
-`
+```
 
 ### Operator Overloading
 
