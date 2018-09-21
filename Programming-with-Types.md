@@ -73,7 +73,7 @@ abstract class Person { // Class is abstract
 
 ### Modifiers
 
-Kotlin makes everything is public by default(kotlin does not use packages for visibility scoping)
+Kotlin makes everything public by default(kotlin does not use packages for visibility scoping)
 
 But it does have `internal`. This makes it visible to everything within that module.
 
@@ -181,5 +181,15 @@ val aMeeting = Meeting("A Meeting", "London")
 val anotherMeeting = aMeeting.copy(location = "New York")
 ```
 
+Random Note: In Kotlin `==` calls down to `.equals()`
 
- 
+
+## Summary
+
+* Interfaces can have default methods
+* Classes similar in many ways to Java
+* Constructors part of class definition
+* Constructors can take default parameters
+* Classes are final by default
+* sealed classes restricts hierarchy
+* Dara classes simplify some basics (provide toString, hashCode, equals methods)
