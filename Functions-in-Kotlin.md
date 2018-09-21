@@ -18,11 +18,11 @@
 
 ### Calling Kotlin method from Java File/Class
 
-<KotlinFileName><KT>.<methodName>
+`<KotlinFileName><KT>.<methodName>`
 
 For example, if you have a `Program.kt` file with a method display, you would call `ProgramKt.display()` to call the method from the Java File.
 
-You can also use `@file:JvmName("<file-name>")` and reference the Class through the <file-name>
+You can also use `@file:JvmName("<file-name>")` and reference the Class through the `<file-name>`
 
 ### Default Parameters:
 
@@ -34,9 +34,10 @@ Will default useProxy to true if not given.
 
 Giving the parameter a name when we call the function.
 
-` fun connect(addr: URI, useProxy: Boolean = true) {}
-
-connect (URI(...), useProxy = false)`
+``` 
+fun connect(addr: URI, useProxy: Boolean = true) {}
+connect (URI(...), useProxy = false)
+```
 
 Note: Cannot mix named and unnamed arguments.
 
@@ -50,10 +51,11 @@ Kotlin generates static functions from the generated extension function
 
 Using extension functions cuts down on use of utility classes and makes code much easier to read.
 
-` fun String.replaceMultipleWhiteSpace() : String {
+```
+fun String.replaceMultipleWhiteSpace() : String {
      //do stuff on string(use "this" to reference the string being used on)
 }
-`
+```
 
 Now in code you can use <string>.replaceMultipleWhiteSpace() on any String!
 
@@ -79,9 +81,11 @@ put `operator` before infix fun
 
 Regular recursive function:
 
-` fun fib(n: Int, a: BigInteger, b: BigInteger): BigInteger {
+```
+ fun fib(n: Int, a: BigInteger, b: BigInteger): BigInteger {
     return if (n==0) b else fib(n - 1, a + b, a)
-} `
+} 
+```
 
 If `n` is too large, it will blow up, but you can use `tailrec` to stop it from blowing up. (Basically the compiler changes to call the method as a loop instead of itself over and over)
 
