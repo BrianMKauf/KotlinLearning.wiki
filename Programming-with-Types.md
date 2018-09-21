@@ -115,8 +115,71 @@ fun handlePersonEvent(event: PersonEvent) {
 }
 ```
 
+## Constructors
+
+* Can set `primary constructor` when you declare the class (within the parenthesis in the class definition)
 
 
+` open class Person(val name: String)`
+` val kevin = Person("Kevin")`
 
-* Constructors
-* Data Classes
+* You can also use the init method to set parameters within the class.
+
+```
+open class Person(name: String) {
+   val name: String
+   init {
+      this.name = name
+   }
+}
+
+open class Person(_name: String) {
+   val name = _name
+}
+
+```
+
+### Secondary Constructors
+* Use the constructor keyword
+
+In class : `constructor(name: String, age: Int) : this(name)`
+
+You can have a body, omitted in this example.
+
+However, we prefer to use default values in constructors in Kotlin.
+
+`open class Person(name: String, age = 0) {}`
+
+### Calling 
+
+#### Superclass
+
+```
+class Student(name: String): Person(name)
+```
+
+```
+class Student: Person {
+   constructor(name: String) : super(name)
+}
+```
+
+#### Private Constructors (Usually used to inhibit construction, i.e. to create a singleton)
+
+
+**Revisit**
+
+## Data Classes
+
+* Provide a convenient way to override equals, hashCode, and toString
+* Typically immutable classes
+* Kotlin also generates 'copy' method
+
+```
+data class Meeting(val name: String, val location: String)
+val aMeeting = Meeting("A Meeting", "London")
+val anotherMeeting = aMeeting.copy(location = "New York")
+```
+
+
+ 
