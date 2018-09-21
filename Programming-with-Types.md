@@ -1,11 +1,11 @@
-### Interfaces
+## Interfaces
 
 ```
 interface Time {
     fun setTime(hours: Int, mins: Int = 0, secs: Int = 0)
 }
 ```
-#### Basic Definitions
+### Basic Definitions
 
 Don't use the public keyword on the interface, it is public by default. Default behavior of classes is public.
 
@@ -22,7 +22,7 @@ class YetiTime : Time {
 }
 ```
 
-#### Default Methods
+### Default Methods
 
 Default methods can be created, like java 8. 
 
@@ -38,4 +38,9 @@ If two interfaces are implemented, and both have defaulted methods with the same
 
 *** Need to research this more for a better example ***
 
-#### Properties
+### Properties
+
+## Classes
+ 
+* **final** by default
+* 
