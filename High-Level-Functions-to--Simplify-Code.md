@@ -13,4 +13,5 @@
 ## Closures
 * Kotlin lamdbas can mutate values unlike Java 8 lamdas
 
+`it -> total += it`
 
