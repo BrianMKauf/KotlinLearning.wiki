@@ -2,3 +2,4 @@
 * [[Functions in Kotlin]]
 * [[Programming with Types]]
 * [[Companion Objects]]
+* [[High Level Functions to  Simplify Code]] 
