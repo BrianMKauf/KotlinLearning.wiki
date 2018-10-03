@@ -17,7 +17,7 @@
 The idea of a map is to take one incoming type and transform it into something else or can take the incoming type and transform the data within that type.
 
 
-## Predicates
+### Predicates
 * Lambda that returns a boolean true or false
 
 Examples:
@@ -26,3 +26,5 @@ Examples:
 * count
 * find
 
+## Summary
+* Lists can be very large, and the code that iterates through the list eagerly create lists to hold the result of the output. This can lead to high memory usage. We can use sequences to avoid this!
