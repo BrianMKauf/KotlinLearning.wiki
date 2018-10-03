@@ -7,4 +7,4 @@
 * [[Companion Objects]]
 * [[High Level Functions to  Simplify Code]] 
 * [[Filtering and Sorting]]
-* [[Infinite Lists]]
+* [[Infinite Collections]]
