@@ -14,3 +14,15 @@
 * Similar to select clause in SQL
 * A projection onto an outgoing item
 
+The idea of a map is to take one incoming type and transform it into something else or can take the incoming type and transform the data within that type.
+
+
+## Predicates
+* Lambda that returns a boolean true or false
+
+Examples:
+* all
+* any
+* count
+* find
+
