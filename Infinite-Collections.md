@@ -7,4 +7,8 @@
 * Sequences are lazily evaluated
 * Evaluation does not start until terminal operation is evaluated on the sequence
 
- 
+## Summary 
+* Prefer sequences to lists
+* Lazily Evaluated
+* Prefer to lists
+* Like Java 8 Streams, except streams aren't available on for example.. Android
