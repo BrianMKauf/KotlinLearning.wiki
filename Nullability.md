@@ -38,4 +38,50 @@ m.close()
 We will get the compile time error: `Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type Meeting?`
 
 
+## Assigning non-null to nullable object
 
+~~~
+val m:Meeting? = null
+val newMeeting = Meeting()
+newMeeting = m;
+~~~
+
+We will get a compile time error: `Type mistmatch: inferred type is Meeting? but Meeting was expected`
+
+## Null Checking
+### Safe Call
+* `m?.method()`
+    * Checks for null
+    * Calls function only if non-null reference
+### Elvis Operator
+* `newMeeting = m?:Meeting()
+    * This says, if m is non-null, assign m to newMeeting, otherwise create a Meeting()
+* Also known as the null-coalescing operator
+* Returns value or null
+
+### Safe Cast
+* `val saveable = o as? ISaveable`
+    * This says, if o is of type Isaveable, then assign it to the variable saveable, if not then return null
+    * Type of ISaveable must be xxx?, because it could be null
+* Casts to type or returns null
+
+### Not-Null assertions(!!)
+* `m!!.close()`
+   * Only used if we know something cannot be null
+   * Asserts that something is not null
+   * Throws NPE if it is
+   * Throws at line operator is used(not later)
+   * It's meant to stand out
+
+## `let` function
+* Used to avoid explicit null checks
+* Useful when passing Nullable values to functions expecting non-null values
+
+
+## Late initialized properties
+* Sometimes values cannot be initialized when declared
+* Do not want to mark them as Nullable
+* Use `lateinit` instead
+    * Im declaring this variable now, I don't want it to be null but I promise to initialize it before using it
+
+ 
