@@ -84,4 +84,6 @@ We will get a compile time error: `Type mistmatch: inferred type is Meeting? but
 * Use `lateinit` instead
     * Im declaring this variable now, I don't want it to be null but I promise to initialize it before using it
 
- 
+# Summary
+* Kotlin provides excellent support for handling nulls
+* Better and safer than Java
